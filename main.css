@@ -1,0 +1,37 @@
+.portfillo {
+background: white;
+}
+.heading {
+background: rebeccapurple;
+color: tan;
+padding-bottom:250px;
+padding-top: 250px;
+text-align: center;
+}
+a { 
+padding-inline-start: 20px;
+color: black;
+text-align: center;
+}
+h2{
+    text-align: center;
+    color: brown;
+}
+.aboutme{ 
+    border: 30px gray solid;
+    padding: 20px;
+    margin: 20px;
+    background: yellow;
+}
+.myskills{
+border: 20px gray solid;
+padding: 20px;
+margin: 20px;
+background: yellow;
+}
+.contactme {
+border: 20px gray solid;
+padding: 20px;
+margin: 20px;    
+background: yellow;
+}
